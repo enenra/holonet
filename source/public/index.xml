@@ -6,65 +6,65 @@
       <description>Last 10 notes on HOLONET DATA TERMINAL</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>Rebels</title>
-    <link>https://enenra.github.io/holonet/Scenario/Factions/Rebels</link>
-    <guid>https://enenra.github.io/holonet/Scenario/Factions/Rebels</guid>
+    <title>Sorr-ul-Paan Plateau</title>
+    <link>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Sorr-ul-Paan-Plateau/Sorr-ul-Paan-Plateau</link>
+    <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Sorr-ul-Paan-Plateau/Sorr-ul-Paan-Plateau</guid>
+    <description> Description asd .</description>
+    <pubDate>Tue, 01 Dec 2026 16:44:50 GMT</pubDate>
+  </item><item>
+    <title>Mining Guild</title>
+    <link>https://enenra.github.io/holonet/Scenario/Factions/Mining-Guild</link>
+    <guid>https://enenra.github.io/holonet/Scenario/Factions/Mining-Guild</guid>
     <description> Description a asdasd.</description>
-    <pubDate>Thu, 26 Nov 2026 16:44:54 GMT</pubDate>
+    <pubDate>Tue, 01 Dec 2026 16:44:50 GMT</pubDate>
   </item><item>
     <title>Cuipernam</title>
-    <link>https://enenra.github.io/holonet/Scenario/Locations/Ansion/Sorr-ul-Paan-Plateau/Cuipernam/Cuipernam</link>
-    <guid>https://enenra.github.io/holonet/Scenario/Locations/Ansion/Sorr-ul-Paan-Plateau/Cuipernam/Cuipernam</guid>
+    <link>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Sorr-ul-Paan-Plateau/Cuipernam/Cuipernam</link>
+    <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Sorr-ul-Paan-Plateau/Cuipernam/Cuipernam</guid>
     <description> Description asd .</description>
-    <pubDate>Tue, 24 Nov 2026 21:37:43 GMT</pubDate>
+    <pubDate>Tue, 01 Dec 2026 16:44:50 GMT</pubDate>
   </item><item>
-    <title>Sorr-ul-Paan Plateau</title>
-    <link>https://enenra.github.io/holonet/Scenario/Locations/Ansion/Sorr-ul-Paan-Plateau/Sorr-ul-Paan-Plateau</link>
-    <guid>https://enenra.github.io/holonet/Scenario/Locations/Ansion/Sorr-ul-Paan-Plateau/Sorr-ul-Paan-Plateau</guid>
-    <description> Description asd .</description>
-    <pubDate>Tue, 24 Nov 2026 21:37:21 GMT</pubDate>
-  </item><item>
-    <title>Delgerhan</title>
-    <link>https://enenra.github.io/holonet/Scenario/Locations/Ansion/Delgerhan/Delgerhan</link>
-    <guid>https://enenra.github.io/holonet/Scenario/Locations/Ansion/Delgerhan/Delgerhan</guid>
-    <description> Description asd .</description>
-    <pubDate>Tue, 24 Nov 2026 21:36:24 GMT</pubDate>
-  </item><item>
-    <title>Sam&#039;s Farmstead</title>
-    <link>https://enenra.github.io/holonet/Scenario/Locations/Ansion/Khorun-Expanse/Dashbalar/Sam's-Farmstead</link>
-    <guid>https://enenra.github.io/holonet/Scenario/Locations/Ansion/Khorun-Expanse/Dashbalar/Sam's-Farmstead</guid>
-    <description> Description asd .</description>
-    <pubDate>Tue, 24 Nov 2026 21:34:27 GMT</pubDate>
-  </item><item>
-    <title>Crash Site</title>
-    <link>https://enenra.github.io/holonet/Scenario/Locations/Ansion/Khorun-Expanse/Jundar-Farmstead/Crash-Site</link>
-    <guid>https://enenra.github.io/holonet/Scenario/Locations/Ansion/Khorun-Expanse/Jundar-Farmstead/Crash-Site</guid>
-    <description> Description asd .</description>
-    <pubDate>Tue, 24 Nov 2026 21:34:00 GMT</pubDate>
-  </item><item>
-    <title>Comms Tower</title>
-    <link>https://enenra.github.io/holonet/Scenario/Locations/Ansion/Khorun-Expanse/Jundar-Farmstead/Comms-Tower</link>
-    <guid>https://enenra.github.io/holonet/Scenario/Locations/Ansion/Khorun-Expanse/Jundar-Farmstead/Comms-Tower</guid>
-    <description> Description asd .</description>
-    <pubDate>Tue, 24 Nov 2026 21:33:51 GMT</pubDate>
-  </item><item>
-    <title>Old Outlook</title>
-    <link>https://enenra.github.io/holonet/Scenario/Locations/Ansion/Khorun-Expanse/Jundar-Farmstead/Old-Outlook</link>
-    <guid>https://enenra.github.io/holonet/Scenario/Locations/Ansion/Khorun-Expanse/Jundar-Farmstead/Old-Outlook</guid>
-    <description> Description asd .</description>
-    <pubDate>Tue, 24 Nov 2026 21:33:35 GMT</pubDate>
+    <title>Khorun Expanse</title>
+    <link>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Khorun-Expanse/Khorun-Expanse</link>
+    <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Khorun-Expanse/Khorun-Expanse</guid>
+    <description> Public Holonet Entry The Khorun Expanse is a sparsely populated region located to the west of the capital of Ansion, Cuipernam. While steppe is omnipresent on the planet, nowhere else does it dominate the landscape quite so completely as here.</description>
+    <pubDate>Tue, 01 Dec 2026 16:44:50 GMT</pubDate>
   </item><item>
     <title>New Riverport</title>
-    <link>https://enenra.github.io/holonet/Scenario/Locations/Ansion/Khorun-Expanse/Jundar-Farmstead/New-Riverport</link>
-    <guid>https://enenra.github.io/holonet/Scenario/Locations/Ansion/Khorun-Expanse/Jundar-Farmstead/New-Riverport</guid>
+    <link>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Khorun-Expanse/Jundar-Farmstead/New-Riverport</link>
+    <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Khorun-Expanse/Jundar-Farmstead/New-Riverport</guid>
     <description> Description asd .</description>
-    <pubDate>Tue, 24 Nov 2026 21:32:59 GMT</pubDate>
+    <pubDate>Tue, 01 Dec 2026 16:44:50 GMT</pubDate>
+  </item><item>
+    <title>Old Outlook</title>
+    <link>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Khorun-Expanse/Jundar-Farmstead/Old-Outlook</link>
+    <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Khorun-Expanse/Jundar-Farmstead/Old-Outlook</guid>
+    <description> Description asd .</description>
+    <pubDate>Tue, 01 Dec 2026 16:44:50 GMT</pubDate>
+  </item><item>
+    <title>Crash Site</title>
+    <link>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Khorun-Expanse/Jundar-Farmstead/Crash-Site</link>
+    <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Khorun-Expanse/Jundar-Farmstead/Crash-Site</guid>
+    <description> Description asd .</description>
+    <pubDate>Tue, 01 Dec 2026 16:44:50 GMT</pubDate>
   </item><item>
     <title>Jundar Farmstead</title>
-    <link>https://enenra.github.io/holonet/Scenario/Locations/Ansion/Khorun-Expanse/Jundar-Farmstead/Jundar-Farmstead</link>
-    <guid>https://enenra.github.io/holonet/Scenario/Locations/Ansion/Khorun-Expanse/Jundar-Farmstead/Jundar-Farmstead</guid>
+    <link>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Khorun-Expanse/Jundar-Farmstead/Jundar-Farmstead</link>
+    <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Khorun-Expanse/Jundar-Farmstead/Jundar-Farmstead</guid>
     <description> Description asd .</description>
-    <pubDate>Tue, 24 Nov 2026 21:32:21 GMT</pubDate>
+    <pubDate>Tue, 01 Dec 2026 16:44:50 GMT</pubDate>
+  </item><item>
+    <title>Tormudai Fortress</title>
+    <link>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Khorun-Expanse/Dashbalar/Tormudai-Fortress</link>
+    <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Khorun-Expanse/Dashbalar/Tormudai-Fortress</guid>
+    <description> Public Holonet Entry asdasda .</description>
+    <pubDate>Tue, 01 Dec 2026 16:44:50 GMT</pubDate>
+  </item><item>
+    <title>Comms Tower</title>
+    <link>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Khorun-Expanse/Jundar-Farmstead/Comms-Tower</link>
+    <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Khorun-Expanse/Jundar-Farmstead/Comms-Tower</guid>
+    <description> Description asd .</description>
+    <pubDate>Tue, 01 Dec 2026 16:44:50 GMT</pubDate>
   </item>
     </channel>
   </rss>
