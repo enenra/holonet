@@ -2,8 +2,25 @@
 tags:
   - location
   - hub
+  - unpublished
 Region: "[[Sorr-ul-Paan Plateau]]"
 Affiliation: "[[Civilians]]"
 ---
 > [!quote] Description
 > asd
+
+Cuipernam was a city located on the Sorr-ul-Paan Plateau on the planet of Ansion in the Mid Rim. To the north was the Kander Region. This old settlement was the unofficial capital of the planet, although it was neither the largest nor the most populous of cities. Songoquin Street and Jaaruls Street went through the city, and Lower Cuipernam was a district of it. The entrance to the city was the Govialty Gate.
+
+Cuipernam was originally established as a center of commerce, designed to accommodate the native Alwari and their trading carts. As the city grew, more offworld businessbeings established their companies in Cuipernam, and thus credits flowed freely through the city. Ansion's only major spaceport was located near Cuipernam.
+
+United Ouruvot Communications handled the city's communications.
+
+* trade roads
+* hard borders to farmland
+* dense center
+* tall buildings
+* rooftop gardens
+* reflective to ward off sun - tarps?
+* wind-deflecting curves
+* trade depots in the outskirts
+* logistics hub
