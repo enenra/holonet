@@ -16,4 +16,5 @@ Flair: "The backwater of a backwater planet."
 
 ---
 
-
+> [!intel]- Alliance Intelligence Assessment
+> We've been able to narrow down the source of reports about elements symphatetic to our cause to this region. It is remote enough to not have significant imperial presence.
