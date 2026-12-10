@@ -2,8 +2,11 @@
 tags:
   - faction
   - enemy
+Sentiment: "Hostile"
+Flair: "Self-styled 'freedom fighters' concerned primarily with depriving others of it."
 ---
-> [!quote] Description
+
+> [!holonet] Public Holonet Entry
 > a
 
-asdasd
+---
