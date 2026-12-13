@@ -9,8 +9,8 @@ Affiliation: "[[Mining Guild]]"
 Threat: "Low"
 Armament: "Medium"
 Shield: "Low"
-Engagement Range: 1000
-SOS Range: 5000
+Engagement Range: 1000m
+SOS Range: 5000m
 Size: "Small"
 Spawn Location:
   - Planets
