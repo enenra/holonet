@@ -24,4 +24,12 @@ export const tagIcons: Record<string, any> = {
   cargoship: ShipCargo,
   patrol: RouteArrowRight,
   scout: MapPinSearch,
+
+  threat: ShieldQuestionMark,
+  armament: ShieldQuestionMark,
+  shield: ShieldQuestionMark,
+  engagement_range: ShieldQuestionMark,
+  sos_range: ShieldQuestionMark,
+  size: ShieldQuestionMark,
+
 }

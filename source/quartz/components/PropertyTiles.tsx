@@ -48,10 +48,8 @@ const PropertyTiles: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
     return (
         <section class="property-tiles">
             {validTiles.map((tile) => {
-                const Icon =
-                    typeof tile.icon === "string"
-                        ? tagIcons[tile.icon.toLowerCase()]
-                        : null
+                const iconKey = tile.property.toLowerCase().replace(/\s+/g, "_")
+                const Icon = tagIcons[iconKey]
 
                 const value = frontmatter[tile.property]
 
