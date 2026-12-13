@@ -9,7 +9,8 @@ import { tagIcons } from "../util/tagIcons"
 import { resolveRelative } from "../util/path"
 
 const ArticleTitle: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
-    const title = fileData.frontmatter?.title
+    const title =
+    fileData.frontmatter?.Title ?? fileData.frontmatter?.title
     const tags = fileData.frontmatter?.tags ?? []
 
     if (!title || !fileData.slug) return null

@@ -3,6 +3,7 @@ tags:
   - encounter
   - cargoship
   - header_img
+Title: "Cargo Hauler"
 Class: "YV-865 Aurore-class"
 Affiliation: "[[Mining Guild]]"
 Threat: "Low"
