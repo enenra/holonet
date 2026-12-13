@@ -10,7 +10,8 @@ import { resolveRelative } from "../util/path"
 
 const ArticleTitle: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
     const title =
-    fileData.frontmatter?.Title ?? fileData.frontmatter?.title
+        fileData.frontmatter?.Title ?? fileData.frontmatter?.title
+    const className = fileData.frontmatter?.Class
     const tags = fileData.frontmatter?.tags ?? []
 
     if (!title || !fileData.slug) return null
@@ -48,10 +49,18 @@ const ArticleTitle: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
                     />
                 )}
 
-                <h1 class={`article-title ${hasHeaderImage ? "has-background" : ""}`}>
-                    {TagIcon && <TagIcon size={28} strokeWidth={1.5} />}
-                    {title}
-                </h1>
+                <div class="article-title-text">
+                    <h1 class={`article-title ${hasHeaderImage ? "has-background" : ""}`}>
+                        {TagIcon && <TagIcon size={28} strokeWidth={1.5} />}
+                        {title}
+                    </h1>
+
+                    {className && (
+                        <div class="article-title-class">
+                            {className}
+                        </div>
+                    )}
+                </div>
             </div>
         </>
     )
