@@ -8,7 +8,7 @@ Class: "YV-865 Aurore-class"
 Affiliation: "[[Mining Guild]]"
 Threat: "Low"
 Armament: "Medium"
-Shield: "Medium"
+Shield: "Low"
 Engagement Range: 1000
 SOS Range: 5000
 Size: "Small"
@@ -18,17 +18,17 @@ Spawn Location:
   - Space
 PropertyTiles:
   - property: Threat
-    description: Represents the defensive strength of the vessel's protective shielding.
+    description: Stays its course and only engages when enemies approach to within its engagement range.
   - property: Armament
-    description: Represents the defensive strength of the vessel's protective shielding.
+    description: Decently armed for a ship its size.
   - property: Shield
-    description: Represents the defensive strength of the vessel's protective shielding.
+    description: Not well-shielded for a ship of its size.
   - property: Engagement Range
-    description: Represents the defensive strength of the vessel's protective shielding.
+    description: If an enemy approaches within this range, the encounter will engage in combat.
   - property: SOS Range
-    description: Represents the defensive strength of the vessel's protective shielding.
+    description: The encounter will request help from other ships of its faction within this range.
   - property: Size
-    description: Represents the defensive strength of the vessel's protective shielding.
+    description: A relatively small encounter.
 ---
 
 > [!holonet] Database Entry
@@ -37,4 +37,4 @@ PropertyTiles:
 ---
 
 > [!intel]- Alliance Intelligence Assessment
-> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+> The stock Aurore-class has two medium laser cannon turrets mounted below its wings and one above its stern. An initial approach from above its bow, followed by tailing it from below its stern is recommended. The Guild's crew is generally armed, but caution must be maintained to avoid harm to any slaves that may be employed aboard these ships.
