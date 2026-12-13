@@ -120,10 +120,18 @@ const Properties: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProp
         }
 
         if (value && typeof value === "object") {
-            return JSON.stringify(value)
+            return (
+                <span class="property-plain-text">
+                    {JSON.stringify(value)}
+                </span>
+            )
         }
 
-        return String(value ?? "")
+        return (
+            <span class="property-plain-text">
+                {String(value ?? "")}
+            </span>
+        )
     }
 
     return (
