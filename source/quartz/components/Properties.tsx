@@ -12,7 +12,7 @@ const Properties: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProp
 
     const properties = Object.entries(frontmatter).filter(
         ([key, value]) =>
-            !["tags", "title", "flair", "class"].includes(key.toLowerCase()) &&
+            !["tags", "title", "flair", "class", "propertytiles", "threat", "armament", "shield", "engagement range", "sos range", "size"].includes(key.toLowerCase()) &&
             value != null,
     )
 

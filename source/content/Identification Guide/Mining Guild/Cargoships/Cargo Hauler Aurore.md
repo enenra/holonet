@@ -16,6 +16,25 @@ Spawn Location:
   - Planets
   - Moons
   - Space
+PropertyTiles:
+  - property: Threat
+    icon: neutral
+    description: Represents the defensive strength of the vessel's protective shielding.
+  - property: Armament
+    icon: neutral
+    description: Represents the defensive strength of the vessel's protective shielding.
+  - property: Shield
+    icon: neutral
+    description: Represents the defensive strength of the vessel's protective shielding.
+  - property: Engagement Range
+    icon: neutral
+    description: Represents the defensive strength of the vessel's protective shielding.
+  - property: SOS Range
+    icon: neutral
+    description: Represents the defensive strength of the vessel's protective shielding.
+  - property: Size
+    icon: neutral
+    description: Represents the defensive strength of the vessel's protective shielding.
 ---
 
 > [!holonet] Database Entry
