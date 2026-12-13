@@ -10,6 +10,12 @@ import {
   ShipCargo,
   RouteArrowRight,
   MapPinSearch,
+  Shield,
+  Sword,
+  TriangleExclamationPoint,
+  Crosshair,
+  Volume2,
+  RulerDimensionLine,
 } from "lucide-preact"
 
 export const tagIcons: Record<string, any> = {
@@ -25,11 +31,11 @@ export const tagIcons: Record<string, any> = {
   patrol: RouteArrowRight,
   scout: MapPinSearch,
 
-  threat: ShieldQuestionMark,
-  armament: ShieldQuestionMark,
-  shield: ShieldQuestionMark,
-  engagement_range: ShieldQuestionMark,
-  sos_range: ShieldQuestionMark,
-  size: ShieldQuestionMark,
+  threat: TriangleExclamationPoint,
+  armament: Sword,
+  shield: Shield,
+  engagement_range: Crosshair,
+  sos_range: Volume2,
+  size: RulerDimensionLine,
 
 }
