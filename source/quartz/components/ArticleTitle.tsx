@@ -1,3 +1,4 @@
+
 import {
     QuartzComponent,
     QuartzComponentConstructor,
@@ -5,31 +6,52 @@ import {
 } from "./types"
 
 import { tagIcons } from "../util/tagIcons"
+import { resolveRelative } from "../util/path"
 
 const ArticleTitle: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
     const title = fileData.frontmatter?.title
     const tags = fileData.frontmatter?.tags ?? []
+
+    if (!title || !fileData.slug) return null
 
     const matchingTag = Object.keys(tagIcons).find((iconTag) =>
         tags.some((noteTag) => noteTag.toLowerCase() === iconTag),
     )
 
     const TagIcon = matchingTag ? tagIcons[matchingTag] : null
+
     const isUnpublished = tags.some(
         (tag) => tag.toLowerCase() === "unpublished",
     )
 
-    if (!title) return null
+    const hasHeaderImage = tags.some(
+        (tag) => tag.toLowerCase() === "header_img",
+    )
+
+    const imageSlug = `${fileData.slug}.jpg` as typeof fileData.slug
+    const imageUrl = resolveRelative(fileData.slug, imageSlug)
 
     return (
         <>
             {isUnpublished && (
                 <div class="unpublished-stripe" aria-label="Unpublished" />
             )}
-            <h1 class="article-title">
-                {TagIcon && <TagIcon size={28} strokeWidth={1.5} />}
-                {title}
-            </h1>
+
+            <div class={`article-title-hero ${hasHeaderImage ? "" : "no-image"}`}>
+                {hasHeaderImage && (
+                    <img
+                        class="article-title-background"
+                        src={imageUrl}
+                        alt=""
+                        loading="eager"
+                    />
+                )}
+
+                <h1 class={`article-title ${hasHeaderImage ? "has-background" : ""}`}>
+                    {TagIcon && <TagIcon size={28} strokeWidth={1.5} />}
+                    {title}
+                </h1>
+            </div>
         </>
     )
 }

@@ -2,6 +2,7 @@
 tags:
   - encounter
   - cargoship
+  - header_img
 Class: "YV-865 Aurore-class"
 Affiliation: "[[Mining Guild]]"
 Threat: "Low"

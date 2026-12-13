@@ -6,6 +6,30 @@
       <description>Last 10 notes on HOLONET DATA TERMINAL</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>Cargo Hauler Aurore</title>
+    <link>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Cargo-Hauler-Aurore</link>
+    <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Cargo-Hauler-Aurore</guid>
+    <description> Database Entry Cargo Haulers can be spotted in most inhabited systems. They do not engage in combat unless approaches first, but even friendly targets are discouraged from approaching too closely, for fear of theft.</description>
+    <pubDate>Sun, 13 Dec 2026 17:59:13 GMT</pubDate>
+  </item><item>
+    <title>Scouts &amp; Raiders</title>
+    <link>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Scouts--and--Raiders/Scouts--and--Raiders</link>
+    <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Scouts--and--Raiders/Scouts--and--Raiders</guid>
+    <description></description>
+    <pubDate>Sun, 13 Dec 2026 17:40:40 GMT</pubDate>
+  </item><item>
+    <title>Patrols</title>
+    <link>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Patrols/Patrols</link>
+    <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Patrols/Patrols</guid>
+    <description></description>
+    <pubDate>Sun, 13 Dec 2026 17:40:32 GMT</pubDate>
+  </item><item>
+    <title>Cargoships</title>
+    <link>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Cargoships</link>
+    <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Cargoships</guid>
+    <description>Transclude of Cargo-Hauler-Aurore.</description>
+    <pubDate>Sun, 13 Dec 2026 17:39:16 GMT</pubDate>
+  </item><item>
     <title>Waterhole</title>
     <link>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Kander-Region/Waterhole</link>
     <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Kander-Region/Waterhole</guid>
@@ -41,30 +65,6 @@
     <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Unassigned/Flerauw</guid>
     <description> Description Flerauw was a city on the planet of Ansion in the Mid Rim.</description>
     <pubDate>Tue, 01 Dec 2026 19:24:56 GMT</pubDate>
-  </item><item>
-    <title>Doigon</title>
-    <link>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Unassigned/Doigon</link>
-    <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Unassigned/Doigon</guid>
-    <description> Description Doigon was a city on the planet of Ansion in the Mid Rim.</description>
-    <pubDate>Tue, 01 Dec 2026 19:24:09 GMT</pubDate>
-  </item><item>
-    <title>Valley of the Borokii</title>
-    <link>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Delgerhan/Valley-of-the-Borokii/Valley-of-the-Borokii</link>
-    <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Delgerhan/Valley-of-the-Borokii/Valley-of-the-Borokii</guid>
-    <description> Description The Valley of the Borokii was a valley on Ansion where the ruling Alwari overclan, the Borokii, often camped.</description>
-    <pubDate>Tue, 01 Dec 2026 18:39:00 GMT</pubDate>
-  </item><item>
-    <title>Niruu Plateau</title>
-    <link>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Niruu-Plateau/Niruu-Plateau</link>
-    <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Niruu-Plateau/Niruu-Plateau</guid>
-    <description> Description The Niruu Plateau was a location on Ansion. It was home to the Niruu Alwari and sanwiwood grew there.</description>
-    <pubDate>Tue, 01 Dec 2026 18:31:38 GMT</pubDate>
-  </item><item>
-    <title>Kander Region</title>
-    <link>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Kander-Region/Kander-Region</link>
-    <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Kander-Region/Kander-Region</guid>
-    <description> Description The Kander Region was an agricultural area of Ansion located north of Cuipernam.</description>
-    <pubDate>Tue, 01 Dec 2026 18:16:58 GMT</pubDate>
   </item>
     </channel>
   </rss>

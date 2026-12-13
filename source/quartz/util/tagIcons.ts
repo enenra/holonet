@@ -7,6 +7,9 @@ import {
   Swords,
   ShieldQuestionMark,
   UserGroup,
+  ShipCargo,
+  RouteArrowRight,
+  MapPinSearch,
 } from "lucide-preact"
 
 export const tagIcons: Record<string, any> = {
@@ -18,4 +21,7 @@ export const tagIcons: Record<string, any> = {
   enemy: Swords,
   neutral: ShieldQuestionMark,
   faction: UserGroup,
+  cargoship: ShipCargo,
+  patrol: RouteArrowRight,
+  scout: MapPinSearch,
 }
