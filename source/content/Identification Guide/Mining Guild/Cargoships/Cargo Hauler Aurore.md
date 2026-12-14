@@ -6,7 +6,7 @@ tags:
 Title: "Cargo Hauler"
 Class: "YV-865 Aurore-class"
 Affiliation: "[[Mining Guild]]"
-Threat: "Low"
+Threat: "On Course"
 Armament: "Medium"
 Shield: "Low"
 Engagement Range: 1000m
@@ -16,19 +16,6 @@ Spawn Location:
   - Planets
   - Moons
   - Space
-PropertyTiles:
-  - property: Threat
-    description: Stays its course and only engages when enemies approach to within its engagement range.
-  - property: Armament
-    description: Decently armed for a ship its size.
-  - property: Shield
-    description: Not well-shielded for a ship of its size.
-  - property: Engagement Range
-    description: If an enemy approaches within this range, the encounter will engage in combat.
-  - property: SOS Range
-    description: The encounter will request help from other ships of its faction within this range.
-  - property: Size
-    description: A relatively small encounter.
 ---
 
 > [!holonet] Database Entry

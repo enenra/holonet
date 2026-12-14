@@ -5,53 +5,58 @@ import {
 } from "./types"
 
 import { tagIcons } from "../util/tagIcons"
-
-interface PropertyTile {
-    property: string
-    icon?: string
-    description?: string
-}
+import { propertyTileDefinitions } from "../util/propertyTileDefinitions"
 
 const PropertyTiles: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
     const frontmatter: Record<string, any> = fileData.frontmatter ?? {}
 
-    const tiles = frontmatter.PropertyTiles as PropertyTile[] | undefined
+    const tiles = Object.entries(propertyTileDefinitions).flatMap(
+        ([property, definition]) => {
+            // Find the property in the note, ignoring capitalization.
+            const actualKey = Object.keys(frontmatter).find(
+                (key) => key.toLowerCase() === property.toLowerCase(),
+            )
 
-    if (!Array.isArray(tiles) || tiles.length === 0) {
-        return null
-    }
+            if (!actualKey) return []
 
-    const renderValue = (value: unknown): string => {
-        if (Array.isArray(value)) {
-            return value.map(renderValue).join(", ")
-        }
+            const rawValue = frontmatter[actualKey]
 
-        if (value && typeof value === "object") {
-            return JSON.stringify(value)
-        }
+            if (
+                rawValue == null ||
+                typeof rawValue === "object"
+            ) {
+                return []
+            }
 
-        return String(value ?? "")
-    }
+            const value = String(rawValue).trim()
 
-    const validTiles = tiles.filter(
-        (tile) =>
-            tile &&
-            typeof tile.property === "string" &&
-            Object.prototype.hasOwnProperty.call(frontmatter, tile.property) &&
-            frontmatter[tile.property] != null,
+            // Find a matching predefined value, ignoring capitalization.
+            const matchingValue = Object.entries(definition.values).find(
+                ([definedValue]) =>
+                    definedValue.toLowerCase() === value.toLowerCase(),
+            )
+
+            // Don't display a tile if the value isn't defined centrally.
+            if (!matchingValue) return []
+
+            return [{
+                property,
+                value,
+                description: matchingValue[1].description,
+            }]
+        },
     )
 
-    if (validTiles.length === 0) {
-        return null
-    }
+    if (tiles.length === 0) return null
 
     return (
         <section class="property-tiles">
-            {validTiles.map((tile) => {
-                const iconKey = tile.property.toLowerCase().replace(/\s+/g, "_")
-                const Icon = tagIcons[iconKey]
+            {tiles.map((tile) => {
+                const iconKey = tile.property
+                    .toLowerCase()
+                    .replace(/\s+/g, "_")
 
-                const value = frontmatter[tile.property]
+                const Icon = tagIcons[iconKey]
 
                 return (
                     <div class="property-tile" key={tile.property}>
@@ -70,14 +75,12 @@ const PropertyTiles: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
                         </div>
 
                         <div class="property-tile-value">
-                            {renderValue(value)}
+                            {tile.value}
                         </div>
 
-                        {tile.description && (
-                            <p class="property-tile-description">
-                                {tile.description}
-                            </p>
-                        )}
+                        <p class="property-tile-description">
+                            {tile.description}
+                        </p>
                     </div>
                 )
             })}
