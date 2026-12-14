@@ -1,3 +1,4 @@
+
 import {
     QuartzComponent,
     QuartzComponentConstructor,
@@ -5,14 +6,26 @@ import {
 } from "./types"
 
 import { resolveRelative, simplifySlug, FullSlug } from "../util/path"
-
+import { tagIcons } from "../util/tagIcons"
 
 const Properties: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
-    const frontmatter = fileData.frontmatter ?? {}
+    const frontmatter: Record<string, any> = fileData.frontmatter ?? {}
 
     const properties = Object.entries(frontmatter).filter(
         ([key, value]) =>
-            !["tags", "title", "flair", "class", "propertytiles", "threat", "armament", "shield", "engagement range", "sos range", "size"].includes(key.toLowerCase()) &&
+            ![
+                "tags",
+                "title",
+                "flair",
+                "class",
+                "propertytiles",
+                "threat",
+                "armament",
+                "shield",
+                "engagement range",
+                "sos range",
+                "size",
+            ].includes(key.toLowerCase()) &&
             value != null,
     )
 
@@ -30,10 +43,8 @@ const Properties: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProp
         const normalizedTarget = normalize(target)
         const currentPath = normalize(fileData.slug!).split("/")
 
-        // Remove the current note's filename.
         currentPath.pop()
 
-        // Search the current folder and parent folders, nearest first.
         for (let depth = currentPath.length; depth >= 0; depth--) {
             const folderPath = [
                 ...currentPath.slice(0, depth),
@@ -53,7 +64,6 @@ const Properties: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProp
             if (match) return match
         }
 
-        // Try a vault-wide suffix match.
         const suffixMatch = allFiles.find((file) => {
             const slug = normalize(file.slug!)
             return (
@@ -64,7 +74,6 @@ const Properties: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProp
 
         if (suffixMatch) return suffixMatch
 
-        // Try matching a filename.
         if (!normalizedTarget.includes("/")) {
             return allFiles.find(
                 (file) =>
@@ -73,6 +82,43 @@ const Properties: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProp
         }
 
         return undefined
+    }
+
+    const renderSpawnLocations = (value: unknown) => {
+        const locations = Array.isArray(value) ? value : [value]
+
+        return (
+            <span class="spawn-location-icons">
+                {locations.map((item, index) => {
+                    const label = String(item).trim()
+                    const iconKey = label
+                        .replace(/^\[\[/, "")
+                        .replace(/\]\]$/, "")
+                        .split("|")[0]
+                        .trim()
+                        .toLowerCase()
+                        .replace(/\s+/g, "_")
+
+                    const Icon = tagIcons[iconKey]
+
+                    return (
+                        <span
+                            key={index}
+                            class="spawn-location-icon"
+                        >
+                            {Icon ? (
+                                <>
+                                    <Icon size={28} strokeWidth={1.7} />
+                                    <span class="spawn-location-tooltip">{label}</span>
+                                </>
+                            ) : (
+                                renderValue(item)
+                            )}
+                        </span>
+                    )
+                })}
+            </span>
+        )
     }
 
     const renderValue = (value: unknown): any => {
@@ -141,7 +187,11 @@ const Properties: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProp
                 {properties.map(([key, value]) => (
                     <div class="property-row" key={key}>
                         <dt>{key}</dt>
-                        <dd>{renderValue(value)}</dd>
+                        <dd>
+                            {key.toLowerCase() === "spawn location"
+                                ? renderSpawnLocations(value)
+                                : renderValue(value)}
+                        </dd>
                     </div>
                 ))}
             </dl>

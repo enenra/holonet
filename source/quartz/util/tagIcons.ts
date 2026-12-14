@@ -16,6 +16,8 @@ import {
   Crosshair,
   Volume2,
   RulerDimensionLine,
+  Moon,
+  Sparkles,
 } from "lucide-preact"
 
 export const tagIcons: Record<string, any> = {
@@ -37,5 +39,9 @@ export const tagIcons: Record<string, any> = {
   engagement_range: Crosshair,
   sos_range: Volume2,
   size: RulerDimensionLine,
+
+  planets: Earth,
+  moons:Moon,
+  space:Sparkles,
 
 }
