@@ -60,22 +60,24 @@ const PropertyTiles: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
 
                 return (
                     <div class="property-tile" key={tile.property}>
-                        <div class="property-tile-header">
+                        <div class="property-tile-main">
                             {Icon && (
                                 <Icon
                                     class="property-tile-icon"
-                                    size={22}
-                                    strokeWidth={1.7}
+                                    size={42}
+                                    strokeWidth={1.5}
                                 />
                             )}
 
-                            <h3 class="property-tile-title">
-                                {tile.property}
-                            </h3>
-                        </div>
+                            <div class="property-tile-content">
+                                <h3 class="property-tile-title">
+                                    {tile.property}
+                                </h3>
 
-                        <div class="property-tile-value">
-                            {tile.value}
+                                <div class="property-tile-value">
+                                    {tile.value}
+                                </div>
+                            </div>
                         </div>
 
                         <p class="property-tile-description">
