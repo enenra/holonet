@@ -437,6 +437,11 @@ hr {
     flex-shrink: 0;
     color: #5ce5b5;
 }
+.explorer .folder-title {
+    font-family: var(--bodyFont);
+    font-size: 1rem;
+    font-weight: inherit;
+}
 
 /* Match folder-note typography to individual notes */
 .explorer .folder-container div>a.folder-title {
