@@ -19,8 +19,14 @@ export const propertyTileDefinitions: Record<string, PropertyTileDefinition> = {
             "Medium_OnCourse": {
                 description: "Stays its course and only engages when enemies are detected within its engagement range. Poses a threat in combat.",
             },
-            "Seeking": {
-                description: "asd",
+            "Very Low_Seeking": {
+                description: "Flies a search pattern in an area and engages any enemies that enter its engagement range. Poses barely any threat in combat.",
+            },
+            "Low_Seeking": {
+                description: "Flies a search pattern in an area and engages any enemies that enter its engagement range. Poses some threat in combat.",
+            },
+            "Medium_Seeking": {
+                description: "Flies a search pattern in an area and engages any enemies that enter its engagement range. Poses a threat in combat.",
             },
         },
     },

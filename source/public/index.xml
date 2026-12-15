@@ -6,6 +6,30 @@
       <description>Last 10 notes on HOLONET DATA TERMINAL</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>Long Range Patrol (Heavy) copy</title>
+    <link>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Patrols/Long-Range-Patrol-(Heavy)-copy</link>
+    <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Patrols/Long-Range-Patrol-(Heavy)-copy</guid>
+    <description> Database Entry The Mining Guild frequently conducts Long Range Patrols in their claimed territory. These ships are under orders to engage enemies on sight, but due to the vast territory in need of patrol coverage, they don’t investigate individual areas very closely.</description>
+    <pubDate>Tue, 15 Dec 2026 20:43:06 GMT</pubDate>
+  </item><item>
+    <title>Sector Patrol (Heavy)</title>
+    <link>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Patrols/Sector-Patrol-(Heavy)</link>
+    <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Patrols/Sector-Patrol-(Heavy)</guid>
+    <description> Database Entry The Guild’s Sector Patrols are usually dispatched when suspicious activity has been detected in an area. They investigate these locations closely and are difficult to evade.</description>
+    <pubDate>Tue, 15 Dec 2026 20:43:06 GMT</pubDate>
+  </item><item>
+    <title>Sector Patrol (Ace)</title>
+    <link>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Patrols/Sector-Patrol-(Ace)</link>
+    <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Patrols/Sector-Patrol-(Ace)</guid>
+    <description> Database Entry The Guild’s Sector Patrols are usually dispatched when suspicious activity has been detected in an area. They investigate these locations closely and are difficult to evade.</description>
+    <pubDate>Tue, 15 Dec 2026 20:39:14 GMT</pubDate>
+  </item><item>
+    <title>Sector Patrol</title>
+    <link>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Patrols/Sector-Patrol</link>
+    <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Patrols/Sector-Patrol</guid>
+    <description> Database Entry The Guild’s Sector Patrols are usually dispatched when suspicious activity has been detected in an area. They investigate these locations closely and are difficult to evade.</description>
+    <pubDate>Tue, 15 Dec 2026 20:35:49 GMT</pubDate>
+  </item><item>
     <title>Long Range Patrol (Heavy)</title>
     <link>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Patrols/Long-Range-Patrol-(Heavy)</link>
     <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Patrols/Long-Range-Patrol-(Heavy)</guid>
@@ -41,30 +65,6 @@
     <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Slave-Ship-Aurore</guid>
     <description> Database Entry While slavery is not as commonplace in the Galactic Core, it is part of the everyday reality in the Outer Rim. The Mining Guild uses these ships to ferry its victims between work sites, but many do not survive the trip.</description>
     <pubDate>Tue, 15 Dec 2026 08:52:32 GMT</pubDate>
-  </item><item>
-    <title>Cargo Hauler Aurore</title>
-    <link>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Cargo-Hauler-Aurore</link>
-    <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Cargo-Hauler-Aurore</guid>
-    <description> Database Entry Cargo Haulers can be spotted in most inhabited systems. They do not engage in combat unless approached first, but even friendly targets are discouraged from coming too close, for fear of theft.</description>
-    <pubDate>Sun, 13 Dec 2026 17:59:13 GMT</pubDate>
-  </item><item>
-    <title>Scouts &amp; Raiders</title>
-    <link>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Scouts--and--Raiders/Scouts--and--Raiders</link>
-    <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Scouts--and--Raiders/Scouts--and--Raiders</guid>
-    <description></description>
-    <pubDate>Sun, 13 Dec 2026 17:40:40 GMT</pubDate>
-  </item><item>
-    <title>Patrols</title>
-    <link>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Patrols/Patrols</link>
-    <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Patrols/Patrols</guid>
-    <description>...</description>
-    <pubDate>Sun, 13 Dec 2026 17:40:32 GMT</pubDate>
-  </item><item>
-    <title>Cargoships</title>
-    <link>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Cargoships</link>
-    <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Cargoships</guid>
-    <description> Database Entry In areas the Mining Guild lays claim to, their cargoships are a common occurrence. Used to ferry goods or people between work sites, they are ever wary of attacks by pirates or rebel-sympatizers.</description>
-    <pubDate>Sun, 13 Dec 2026 17:39:16 GMT</pubDate>
   </item>
     </channel>
   </rss>
