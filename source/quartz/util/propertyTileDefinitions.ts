@@ -25,13 +25,13 @@ export const propertyTileDefinitions: Record<string, PropertyTileDefinition> = {
     "Armament": {
         values: {
             "Light": {
-                description: "asd",
+                description: "This encounter is only lightly armed.",
             },
             "Medium": {
-                description: "Decently armed for a ship its size.",
+                description: "Decently armed for its size.",
             },
             "Heavy": {
-                description: "asd",
+                description: "Heavily armed for an encounter of its size. Caution advised.",
             },
         },
     },
@@ -39,13 +39,13 @@ export const propertyTileDefinitions: Record<string, PropertyTileDefinition> = {
     "Shield": {
         values: {
             "Low": {
-                description: "Not well-shielded for a ship of its size.",
+                description: "Not well-shielded for its size.",
             },
             "Medium": {
                 description: "asd",
             },
             "High": {
-                description: "asd",
+                description: "Possesses powerful shielding backed by strong power generation for an encounter of its size.",
             },
         },
     },
@@ -61,7 +61,7 @@ export const propertyTileDefinitions: Record<string, PropertyTileDefinition> = {
     "SOS Range": {
         values: {
             "5000m": {
-                description: "The encounter will request help from other ships of its faction within this range.",
+                description: "The encounter will request help from other encounters of its faction within this range.",
             },
         },
     },
@@ -75,7 +75,7 @@ export const propertyTileDefinitions: Record<string, PropertyTileDefinition> = {
                 description: "A relatively small encounter.",
             },
             "Medium": {
-                description: "asd",
+                description: "An encounter considered to be of medium size.",
             },
             "Large": {
                 description: "asd",

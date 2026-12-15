@@ -6,6 +6,24 @@
       <description>Last 10 notes on HOLONET DATA TERMINAL</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>Cargo Hauler YV-929</title>
+    <link>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Cargo-Hauler-YV-929</link>
+    <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Cargo-Hauler-YV-929</guid>
+    <description> Database Entry Cargo Haulers can be spotted in most inhabited systems. They do not engage in combat unless approached first, but even friendly targets are discouraged from coming too close, for fear of theft.</description>
+    <pubDate>Tue, 15 Dec 2026 09:22:28 GMT</pubDate>
+  </item><item>
+    <title>Cargo Hauler Gozanti</title>
+    <link>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Cargo-Hauler-Gozanti</link>
+    <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Cargo-Hauler-Gozanti</guid>
+    <description> Database Entry Cargo Haulers can be spotted in most inhabited systems. They do not engage in combat unless approached first, but even friendly targets are discouraged from coming too close, for fear of theft.</description>
+    <pubDate>Tue, 15 Dec 2026 09:00:33 GMT</pubDate>
+  </item><item>
+    <title>Slave Ship Aurore</title>
+    <link>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Slave-Ship-Aurore</link>
+    <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Slave-Ship-Aurore</guid>
+    <description> Database Entry While slavery is not as commonplace in the Galactic Core, it is part of the everyday reality in the Outer Rim. The Mining Guild uses these ships to ferry its victims between work sites, but many do not survive the trip.</description>
+    <pubDate>Tue, 15 Dec 2026 08:52:32 GMT</pubDate>
+  </item><item>
     <title>Cargo Hauler Aurore</title>
     <link>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Cargo-Hauler-Aurore</link>
     <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Cargo-Hauler-Aurore</guid>
@@ -27,7 +45,7 @@
     <title>Cargoships</title>
     <link>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Cargoships</link>
     <guid>https://enenra.github.io/holonet/Identification-Guide/Mining-Guild/Cargoships/Cargoships</guid>
-    <description>Transclude of Cargo-Hauler-Aurore.</description>
+    <description>Transclude of Cargo-Hauler-Aurore Transclude of Cargo-Hauler-Gozanti Transclude of Cargo-Hauler-YV-929 Transclude of Slave-Ship-Aurore.</description>
     <pubDate>Sun, 13 Dec 2026 17:39:16 GMT</pubDate>
   </item><item>
     <title>Waterhole</title>
@@ -47,24 +65,6 @@
     <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Unassigned/Piyanzi</guid>
     <description> Description Piyanzi was a city on Ansion. It had an annual trade fair visited by the Qulun.</description>
     <pubDate>Tue, 01 Dec 2026 19:26:11 GMT</pubDate>
-  </item><item>
-    <title>Korumdah</title>
-    <link>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Unassigned/Korumdah</link>
-    <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Unassigned/Korumdah</guid>
-    <description> Description Korumdah was a city on Ansion. Kandah’s family owned estates there.</description>
-    <pubDate>Tue, 01 Dec 2026 19:25:50 GMT</pubDate>
-  </item><item>
-    <title>Hurkaset</title>
-    <link>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Unassigned/Hurkaset</link>
-    <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Unassigned/Hurkaset</guid>
-    <description> Description Hurkaset was a city on Ansion. The Unity Council leader Fargane and his family lived there, where they owned a business located within that city.</description>
-    <pubDate>Tue, 01 Dec 2026 19:25:17 GMT</pubDate>
-  </item><item>
-    <title>Flerauw</title>
-    <link>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Unassigned/Flerauw</link>
-    <guid>https://enenra.github.io/holonet/Scenario/Ansion-System/Ansion/Unassigned/Flerauw</guid>
-    <description> Description Flerauw was a city on the planet of Ansion in the Mid Rim.</description>
-    <pubDate>Tue, 01 Dec 2026 19:24:56 GMT</pubDate>
   </item>
     </channel>
   </rss>
