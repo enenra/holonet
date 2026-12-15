@@ -9,8 +9,8 @@ import { resolveRelative } from "../util/path"
 
 // Set your preferred tab order here.
 const tabOrder = [
-    "Operation Pathmaker",
-    "Identification Guide",
+    "Operation-Pathmaker",
+    "Identification-Guide",
 ]
 
 // Retain discovered folder notes between page renders.
