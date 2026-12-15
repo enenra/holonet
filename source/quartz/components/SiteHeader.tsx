@@ -9,7 +9,7 @@ import { resolveRelative } from "../util/path"
 
 // Set your preferred tab order here.
 const tabOrder = [
-    "Scenario",
+    "Operation Pathmaker",
     "Identification Guide",
 ]
 
