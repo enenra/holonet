@@ -7,11 +7,11 @@ Title: "Sector Patrol Wing"
 Class: "TIE/mg Starfighter"
 Affiliation: "[[Mining Guild]]"
 Threat: "Low_Seeking"
-Armament: "Light"
+Armament: "Medium"
 Shield: "None"
 Engagement Range: 2000m
 SOS Range: 5000m
-Size: "Very Small"
+Size: "Small"
 Spawn Location:
   - Planets
   - Moons
@@ -26,4 +26,4 @@ Spawn Location:
 ---
 
 > [!intel]- Alliance Intelligence Assessment
-> Red stripes on the wings of a TIE/mg distinguish it as being flown by a Guild veteran. Disciplined and experienced, they can quickly turn the tables on an opponent but are ultimately still limited by the capabilities of their craft.
+> The Guild's Sector Patrol Wings always operate in triplets and try to make up for quality and skill with numbers and questionable decisions. It is recommended to ambush them and take out at least one of their number in the initial approach before starting a dogfight.
