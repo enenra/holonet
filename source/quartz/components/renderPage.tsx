@@ -9,6 +9,9 @@ import { Root, Element, ElementContent } from "hast"
 import { GlobalConfiguration } from "../cfg"
 import { i18n } from "../i18n"
 import SiteHeaderConstructor from "./SiteHeader"
+import rehypeParse from "rehype-parse"
+import { unified } from "unified"
+import ArticleTitleConstructor from "./ArticleTitle"
 
 interface RenderComponents {
     head: QuartzComponent
@@ -147,32 +150,38 @@ export function renderPage(
                         },
                     ]
                 } else if (page.htmlAst) {
-                    // page transclude
+                    const EmbeddedArticleTitle = ArticleTitleConstructor()
+
+                    const titleHtml = render(
+                        <EmbeddedArticleTitle
+                            {...componentData}
+                            fileData={page}
+                        />,
+                    )
+
+                    const titleTree = unified()
+                        .use(rehypeParse, { fragment: true })
+                        .parse(titleHtml) as Root
+
                     node.children = [
-                        {
-                            type: "element",
-                            tagName: "h1",
-                            properties: {},
-                            children: [
-                                {
-                                    type: "text",
-                                    value:
-                                        page.frontmatter?.title ??
-                                        i18n(cfg.locale).components.transcludes.transcludeOf({
-                                            targetSlug: page.slug!,
-                                        }),
-                                },
-                            ],
-                        },
+                        ...(titleTree.children as ElementContent[]).map((child) =>
+                            normalizeHastElement(child as Element, slug, transcludeTarget),
+                        ),
                         ...(page.htmlAst.children as ElementContent[]).map((child) =>
                             normalizeHastElement(child as Element, slug, transcludeTarget),
                         ),
                         {
                             type: "element",
                             tagName: "a",
-                            properties: { href: inner.properties?.href, class: ["internal", "transclude-src"] },
+                            properties: {
+                                href: inner.properties?.href,
+                                class: ["internal", "transclude-src"],
+                            },
                             children: [
-                                { type: "text", value: i18n(cfg.locale).components.transcludes.linkToOriginal },
+                                {
+                                    type: "text",
+                                    value: i18n(cfg.locale).components.transcludes.linkToOriginal,
+                                },
                             ],
                         },
                     ]
