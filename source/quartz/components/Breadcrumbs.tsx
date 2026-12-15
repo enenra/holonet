@@ -116,7 +116,8 @@ export default ((opts?: Partial<BreadcrumbOptions>) => {
                 if (options.resolveFrontmatterTitle && currentFile) {
                     const title = currentFile.frontmatter!.title
                     if (title !== "index") {
-                        curPathSegment = title
+                        curPathSegment =
+                            title === "Operation Pathmaker" ? "Pathmaker" : title
                     }
                 }
 
