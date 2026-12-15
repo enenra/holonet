@@ -38,6 +38,9 @@ export const propertyTileDefinitions: Record<string, PropertyTileDefinition> = {
 
     "Shield": {
         values: {
+            "None": {
+                description: "This encounter possesses no shield generator at all.",
+            },
             "Low": {
                 description: "Not well-shielded for its size.",
             },
@@ -53,7 +56,10 @@ export const propertyTileDefinitions: Record<string, PropertyTileDefinition> = {
     "Engagement Range": {
         values: {
             "1000m": {
-                description: "If an enemy approaches within this range, the encounter will engage in combat.",
+                description: "A small engagement range. Will hardly ever engage in combat unless actively approached first.",
+            },
+            "2000m": {
+                description: "The standard engagement range for combat encounters.",
             },
         },
     },
@@ -69,7 +75,7 @@ export const propertyTileDefinitions: Record<string, PropertyTileDefinition> = {
     "Size": {
         values: {
             "Very Small": {
-                description: "asd",
+                description: "A very small encounter.",
             },
             "Small": {
                 description: "A relatively small encounter.",
