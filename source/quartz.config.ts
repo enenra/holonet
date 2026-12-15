@@ -67,6 +67,7 @@ const config: QuartzConfig = {
                 keepBackground: false,
             }),
             Plugin.ObsidianFlavoredMarkdown({ enableInHtmlEmbed: false }),
+            Plugin.PropertyTiles(),
             Plugin.GitHubFlavoredMarkdown(),
             Plugin.TableOfContents(),
             Plugin.CrawlLinks({ markdownLinkResolution: "shortest" }),

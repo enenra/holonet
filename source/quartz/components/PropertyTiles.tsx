@@ -70,9 +70,9 @@ const PropertyTiles: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
                             )}
 
                             <div class="property-tile-content">
-                                <h3 class="property-tile-title">
+                                <div class="property-tile-title">
                                     {tile.property}
-                                </h3>
+                                </div>
 
                                 <div class="property-tile-value">
                                     {tile.value}
