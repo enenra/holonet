@@ -777,6 +777,43 @@ header.site-header {
     }
 }
 
+/* Make the popover itself the responsive container */
+.popover > .popover-inner {
+    container-type: inline-size;
+    container-name: note-preview;
+}
+
+/* Property tiles: 2 columns when the preview is narrow */
+@container note-preview (max-width: 550px) {
+    .property-tiles {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Very narrow previews: 1 column */
+@container note-preview (max-width: 340px) {
+    .property-tiles {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Shrink the affiliation logo */
+@container note-preview (max-width: 550px) {
+    .article-title-logo-link {
+        width: 100px;
+        height: 100px;
+        right: 0.75rem;
+    }
+}
+
+@container note-preview (max-width: 380px) {
+    .article-title-logo-link {
+        width: 65px;
+        height: 65px;
+        right: 0.5rem;
+    }
+}
+
 @media (max-width: 700px) {
     .property-tiles {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -787,6 +824,11 @@ header.site-header {
     .property-tiles {
         grid-template-columns: 1fr;
     }
+}
+
+/* Make hover previews responsive to their own width */
+.popover > .popover-inner {
+  container-type: inline-size;
 }
 
 .spawn-location-icon {
@@ -828,4 +870,35 @@ header.site-header {
     align-items: center;
     flex-wrap: wrap;
     gap: 1rem;
+}
+
+@media all and (max-width: 1150px) {
+  .page > #quartz-body {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas:
+      "grid-header"
+      "grid-center"
+      "grid-sidebar-right"
+      "grid-footer" !important;
+
+    & > .sidebar.left {
+      display: none !important;
+    }
+
+    & > .sidebar.right {
+      display: flex;
+      grid-area: grid-sidebar-right;
+      position: initial;
+      height: unset;
+      width: 100%;
+      flex-direction: row;
+      padding: 0;
+    }
+
+    & > .center {
+      grid-area: grid-center;
+      min-width: 0;
+      width: 100%;
+    }
+  }
 }

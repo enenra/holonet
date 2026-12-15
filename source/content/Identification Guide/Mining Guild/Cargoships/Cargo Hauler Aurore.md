@@ -19,7 +19,7 @@ Spawn Location:
 ---
 
 > [!holonet] Database Entry
-> Cargo Haulers can be spotted in most inhabited systems. They do not engage in combat unless approached first, but even friendly targets are discouraged from approaching too closely, for fear of theft.
+> Cargo Haulers can be spotted in most inhabited systems. They do not engage in combat unless approached first, but even friendly targets are discouraged from coming too close, for fear of theft.
 
 > [!property-tiles]
 
