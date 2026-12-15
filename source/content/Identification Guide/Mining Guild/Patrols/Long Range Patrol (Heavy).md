@@ -26,4 +26,4 @@ Spawn Location:
 ---
 
 > [!intel]- Alliance Intelligence Assessment
-> The stock Aurore-class has two medium laser cannon turrets mounted below its wings and one above its aft. An initial approach from above its bow, followed by tailing it from below its stern is recommended. The Guild's crew is generally armed, but caution must be maintained to avoid harm to any slaves that may be employed aboard these ships.
+> The stock Aurore-class has two medium laser cannon turrets mounted below its wings and one above its aft. An initial approach from above its bow, followed by tailing it from below its stern is recommended. Ensure you are never caught unaware by these patrols, especially while immobile on the surface, as they can bring down significant firepower with their dorsal turrets.

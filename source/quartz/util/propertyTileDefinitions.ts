@@ -11,13 +11,13 @@ export const propertyTileDefinitions: Record<string, PropertyTileDefinition> = {
     "Threat": {
         values: {
             "Very Low_OnCourse": {
-                description: "Stays its course and only engages when enemies are detected within its engagement range.",
+                description: "Stays its course and only engages when enemies are detected within its engagement range. Poses barely any threat in combat.",
             },
             "Low_OnCourse": {
-                description: "Stays its course and only engages when enemies are detected within its engagement range.",
+                description: "Stays its course and only engages when enemies are detected within its engagement range. Poses some threat in combat.",
             },
             "Medium_OnCourse": {
-                description: "Stays its course and only engages when enemies are detected within its engagement range.",
+                description: "Stays its course and only engages when enemies are detected within its engagement range. Poses a threat in combat.",
             },
             "Seeking": {
                 description: "asd",
