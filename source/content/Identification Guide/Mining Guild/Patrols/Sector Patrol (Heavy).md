@@ -3,7 +3,7 @@ tags:
   - encounter
   - patrol
   - header_img
-Title: "Long Range Patrol (Heavy)"
+Title: "Sector Patrol (Heavy)"
 Class: "YV-865 Aurore-class"
 Affiliation: "[[Mining Guild]]"
 Threat: "Medium_Seeking"

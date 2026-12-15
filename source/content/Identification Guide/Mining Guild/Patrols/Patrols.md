@@ -12,3 +12,8 @@ Affiliation: "[[Mining Guild]]"
 ![[Long Range Patrol]]
 ![[Long Range Patrol (Ace)]]
 ![[Long Range Patrol (Heavy)]]
+![[Sector Patrol]]
+![[Sector Patrol (Ace)]]
+![[Sector Patrol (Heavy)]]
+![[Sector Patrol Wing]]
+![[Sector Patrol Wing (Ace)]]
