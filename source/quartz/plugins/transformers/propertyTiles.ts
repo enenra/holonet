@@ -9,64 +9,65 @@ import { tagIcons } from "../../util/tagIcons"
 import { propertyTileDefinitions } from "../../util/propertyTileDefinitions"
 
 function renderPropertyTiles(frontmatter: Record<string, any>): string {
-  const tiles = Object.entries(propertyTileDefinitions).flatMap(
-    ([property, definition]) => {
-      const actualKey = Object.keys(frontmatter).find(
-        (key) => key.toLowerCase() === property.toLowerCase(),
-      )
+    const tiles = Object.entries(propertyTileDefinitions).flatMap(
+        ([property, definition]) => {
+            const actualKey = Object.keys(frontmatter).find(
+                (key) => key.toLowerCase() === property.toLowerCase(),
+            )
 
-      if (!actualKey) return []
+            if (!actualKey) return []
 
-      const rawValue = frontmatter[actualKey]
+            const rawValue = frontmatter[actualKey]
 
-      if (rawValue == null || typeof rawValue === "object") return []
+            if (rawValue == null || typeof rawValue === "object") return []
 
-      const value = String(rawValue).trim()
+            const value = String(rawValue).trim()
+            const displayValue = value.split("_")[0].trim()
 
-      const matchingValue = Object.entries(definition.values).find(
-        ([definedValue]) =>
-          definedValue.toLowerCase() === value.toLowerCase(),
-      )
+            const matchingValue = Object.entries(definition.values).find(
+                ([definedValue]) =>
+                    definedValue.toLowerCase() === value.toLowerCase(),
+            )
 
-      if (!matchingValue) return []
+            if (!matchingValue) return []
 
-      return [{
-        property,
-        value,
-        description: matchingValue[1].description,
-      }]
-    },
-  )
+            return [{
+                property,
+                value: displayValue,
+                description: matchingValue[1].description,
+            }]
+        },
+    )
 
-  if (tiles.length === 0) return ""
+    if (tiles.length === 0) return ""
 
-  const escapeHtml = (value: string) =>
-    value.replace(/[&<>"']/g, (char) => {
-      const entities: Record<string, string> = {
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#39;",
-      }
-      return entities[char]
-    })
+    const escapeHtml = (value: string) =>
+        value.replace(/[&<>"']/g, (char) => {
+            const entities: Record<string, string> = {
+                "&": "&amp;",
+                "<": "&lt;",
+                ">": "&gt;",
+                '"': "&quot;",
+                "'": "&#39;",
+            }
+            return entities[char]
+        })
 
-  const tileHtml = tiles.map((tile) => {
-    const iconKey = tile.property.toLowerCase().replace(/\s+/g, "_")
-    const Icon = tagIcons[iconKey]
+    const tileHtml = tiles.map((tile) => {
+        const iconKey = tile.property.toLowerCase().replace(/\s+/g, "_")
+        const Icon = tagIcons[iconKey]
 
-    const iconHtml = Icon
-      ? renderToString(
-          h(Icon, {
-            class: "property-tile-icon",
-            size: 42,
-            strokeWidth: 1.5,
-          }),
-        )
-      : ""
+        const iconHtml = Icon
+            ? renderToString(
+                h(Icon, {
+                    class: "property-tile-icon",
+                    size: 42,
+                    strokeWidth: 1.5,
+                }),
+            )
+            : ""
 
-    return `
+        return `
       <div class="property-tile">
         <div class="property-tile-main">
           ${iconHtml}
@@ -84,57 +85,57 @@ function renderPropertyTiles(frontmatter: Record<string, any>): string {
         </p>
       </div>
     `
-  }).join("")
+    }).join("")
 
-  return `<section class="property-tiles">${tileHtml}</section>`
+    return `<section class="property-tiles">${tileHtml}</section>`
 }
 
 export const PropertyTiles: QuartzTransformerPlugin = () => ({
-  name: "PropertyTiles",
+    name: "PropertyTiles",
 
-  markdownPlugins() {
-    return [
-      () => (tree: Root, file) => {
-        const frontmatter = (
-          file.data.frontmatter ?? {}
-        ) as Record<string, any>
+    markdownPlugins() {
+        return [
+            () => (tree: Root, file) => {
+                const frontmatter = (
+                    file.data.frontmatter ?? {}
+                ) as Record<string, any>
 
-        visit(tree, "blockquote", (node, index, parent) => {
-          if (!parent || index === undefined) return
+                visit(tree, "blockquote", (node, index, parent) => {
+                    if (!parent || index === undefined) return
 
-          const properties = (
-            node as typeof node & {
-              data?: {
-                hProperties?: {
-                  className?: string
-                }
-              }
-            }
-          ).data?.hProperties
+                    const properties = (
+                        node as typeof node & {
+                            data?: {
+                                hProperties?: {
+                                    className?: string
+                                }
+                            }
+                        }
+                    ).data?.hProperties
 
-          const classNames = properties?.className
+                    const classNames = properties?.className
 
-          if (
-            typeof classNames !== "string" ||
-            !classNames.split(" ").includes("property-tiles")
-          ) {
-            return
-          }
+                    if (
+                        typeof classNames !== "string" ||
+                        !classNames.split(" ").includes("property-tiles")
+                    ) {
+                        return
+                    }
 
-          const html = renderPropertyTiles(frontmatter)
+                    const html = renderPropertyTiles(frontmatter)
 
-          if (html) {
-            parent.children.splice(index, 1, {
-              type: "html",
-              value: html,
-            })
-          } else {
-            parent.children.splice(index, 1)
-          }
+                    if (html) {
+                        parent.children.splice(index, 1, {
+                            type: "html",
+                            value: html,
+                        })
+                    } else {
+                        parent.children.splice(index, 1)
+                    }
 
-          return SKIP
-        })
-      },
-    ]
-  },
+                    return SKIP
+                })
+            },
+        ]
+    },
 })

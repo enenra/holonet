@@ -6,7 +6,7 @@ tags:
 Title: "Cargo Hauler"
 Class: "YV-929 Armed Transport"
 Affiliation: "[[Mining Guild]]"
-Threat: "On Course"
+Threat: "Low_OnCourse"
 Armament: "Heavy"
 Shield: "High"
 Engagement Range: 1000m

@@ -6,7 +6,7 @@ tags:
 Title: "Cargo Hauler"
 Class: "C-ROC Gozanti-class"
 Affiliation: "[[Mining Guild]]"
-Threat: "On Course"
+Threat: "Low_OnCourse"
 Armament: "Light"
 Shield: "Low"
 Engagement Range: 1000m

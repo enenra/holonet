@@ -6,7 +6,7 @@ tags:
 Title: "Long Range Patrol (Heavy)"
 Class: "YV-865 Aurore-class"
 Affiliation: "[[Mining Guild]]"
-Threat: "On Course"
+Threat: "Medium_OnCourse"
 Armament: "Medium"
 Shield: "Low"
 Engagement Range: 2000m

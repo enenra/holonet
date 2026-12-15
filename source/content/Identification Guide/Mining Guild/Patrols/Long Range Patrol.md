@@ -6,7 +6,7 @@ tags:
 Title: "Long Range Patrol"
 Class: "TIE/mg Starfighter"
 Affiliation: "[[Mining Guild]]"
-Threat: "On Course"
+Threat: "Very Low_OnCourse"
 Armament: "Light"
 Shield: "None"
 Engagement Range: 2000m

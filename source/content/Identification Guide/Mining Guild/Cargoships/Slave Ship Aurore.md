@@ -6,7 +6,7 @@ tags:
 Title: "Slave Ship"
 Class: "YV-865 Aurore-class"
 Affiliation: "[[Mining Guild]]"
-Threat: "On Course"
+Threat: "Low_OnCourse"
 Armament: "Medium"
 Shield: "Low"
 Engagement Range: 1000m
