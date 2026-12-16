@@ -1,6 +1,13 @@
 ---
 tags:
+  - encounter_overview
   - scout
   - unpublished
-Sentiment: "Hostile"
+Affiliation: [[Mining Guild]]
 ---
+
+> [!holonet] Database Entry
+> asd
+
+---
+

@@ -1,5 +1,6 @@
 ---
 tags:
+  - encounter_overview
   - patrol
 Affiliation: "[[Mining Guild]]"
 ---
