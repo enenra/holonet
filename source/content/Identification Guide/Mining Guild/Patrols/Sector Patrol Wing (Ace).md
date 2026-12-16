@@ -3,7 +3,7 @@ tags:
   - encounter
   - patrol
   - header_img
-Title: "Sector Patrol Wing"
+Title: "Sector Patrol Wing (Ace)"
 Class: "TIE/mg Starfighter"
 Affiliation: "[[Mining Guild]]"
 Threat: "Medium_Seeking"
