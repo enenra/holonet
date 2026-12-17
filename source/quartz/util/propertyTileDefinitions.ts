@@ -10,6 +10,15 @@ export interface PropertyTileDefinition {
 export const propertyTileDefinitions: Record<string, PropertyTileDefinition> = {
     "Threat": {
         values: {
+            "Very Low_Scout": {
+                description: "Flies on a predetermined course and scans the area periodically. If it detects an enemy it will approach to investigate. Poses barely any threat in combat.",
+            },
+            "Very Low_Raider": {
+                description: "Actively searches for enemies. Poses barely any threat in combat.",
+            },
+            "Low_Raider": {
+                description: "Actively searches for enemies. Poses some threat in combat.",
+            },
             "Very Low_OnCourse": {
                 description: "Stays its course and only engages when enemies are detected within its engagement range. Poses barely any threat in combat.",
             },
@@ -67,8 +76,14 @@ export const propertyTileDefinitions: Record<string, PropertyTileDefinition> = {
             "1000m": {
                 description: "A small engagement range. Will hardly ever engage in combat unless actively approached first.",
             },
+            "1500m": {
+                description: "Attempts to avoid combat by only engaging an enemy if they enter its reduced engagement range.",
+            },
             "2000m": {
                 description: "The standard engagement range for combat encounters.",
+            },
+            "15000m": {
+                description: "Will engage at maximum range. If you can see it, you are within its engagement range.",
             },
         },
     },
